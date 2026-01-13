@@ -1,0 +1,4 @@
+Episode 1/10000 - Steps: 100, Return: -112.41, Epsilon: 1.000, Loss: 0.000, Reward: -178.80
+Episode 2/10000 - Steps: 100, Return: -109.09, Epsilon: 0.995, Loss: 0.000, Reward: -174.00
+Episode 3/10000 - Steps: 100, Return: -103.49, Epsilon: 0.990, Loss: 0.000, Reward: -159.30
+Episode 4/10000 - Steps: 100, Return: -115.53, Epsilon: 0.985, Loss: 0.000, Reward: -181.90
